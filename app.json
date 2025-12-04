@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Just todo",
+    "slug": "just-todo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/Splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.anonymous.todo"
+    },
+    "web": {
+      "favicon": "./assets/Icon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "528701e5-eb55-47c9-b588-f4607513bb50"
+      }
+    }
+  }
+}
